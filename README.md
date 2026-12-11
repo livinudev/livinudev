@@ -2,7 +2,7 @@
 
 I'm a student interested in software development and building things with code. I enjoy exploring new technologies, working on personal projects, and learning how software works behind the scenes.
 
-I'm currently focusing on JavaScript and TypeScript, with an interest in web development, open-source software, and building useful applications.
+I'm currently focusing on JavaScript and Python, with an interest in web development, open-source software, and building useful applications.
 
 ### 💻 What I'm interested in
 - Software and web development
