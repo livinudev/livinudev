@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Livinu! 👋
 
-<!--
-**livinudev/livinudev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student interested in software development and building things with code. I enjoy exploring new technologies, working on personal projects, and learning how software works behind the scenes.
 
-Here are some ideas to get you started:
+I'm currently focusing on JavaScript and TypeScript, with an interest in web development, open-source software, and building useful applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 What I'm interested in
+- Software and web development
+- Open-source projects
+- Linux and customising my workflow
+- Exploring new technologies
+
+### 🛠️ Technologies
+- JavaScript, Python, Lua, Rust
+- Git
+- Debian/Arch Linux
+- Neovim/VS Codium
+
+### 📂 Projects
+I use this GitHub to share projects I'm working on, experiments, and things I build while learning.
+
+### 🌱 Currently
+Learning, experimenting, and working on new ideas.
+
